@@ -1,5 +1,5 @@
 {
-    "version": "2026-03-13",
+    "version": "2026-12-18",
     "description": "This pack includes every natively supported free encoder binary for use with the Converter foobar2000 component.",
     "homepage": "https://www.foobar2000.org/encoderpack",
     "license": {
@@ -9,8 +9,8 @@
     "suggest": {
         "Foobar2000": "extras/foobar2000"
     },
-    "url": "https://www.videohelp.com/download/Free_Encoder_Pack-2026-03-13.exe#/dl.7z",
-    "hash": "8ede5a6b34cc9e6a0f3bcabb2daab4408ed95801bcc7046c4217782720e5384a",
+    "url": "https://www.videohelp.com/download/Free_Encoder_Pack-2026-12-18.exe#/dl.7z",
+    "hash": "66ccb8a6b6129957cf3a10bf8ffca0288d11378b27a4bdb1a8a43e0501b6813a",
     "installer": {
         "script": [
             "Remove-Item \"$dir\\`$PLUGINSDIR\" -Force -Recurse",
