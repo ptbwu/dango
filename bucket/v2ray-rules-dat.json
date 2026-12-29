@@ -1,11 +1,11 @@
 {
-    "version": "202612281612",
+    "version": "202612290344",
     "description": "Enhanced ruleset for V2Ray (unofficial)",
     "homepage": "https://github.com/Loyalsoldier/v2ray-rules-dat",
     "license": "GPL-3.0-only",
     "depends": "v2ray",
-    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612281612/rules.zip",
-    "hash": "d3ff9d50e692731e126170f85190dcc34b28c11d1498ba9728bd901c4cc5ea49",
+    "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612290344/rules.zip",
+    "hash": "e2d188713aab37190e725b19db52af0f24d9b2166e6b64336503be37256fd40d",
     "installer": {
         "script": [
             "if (-not (Test-Path \"$persist_dir\\v2ray-rules-dat\")) {",
